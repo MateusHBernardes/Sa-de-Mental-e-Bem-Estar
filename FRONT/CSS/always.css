@@ -1,0 +1,28 @@
+body {
+    background-color: #64b5f6;
+    padding-top: 70px; /* espaço para navbar fixa */
+}
+
+nav {
+    /* background-color: #ce93d8; */
+    background-color: #4db6ac;
+}
+
+.navbar-brand, .textos {
+    color: #ffffff;
+}
+
+.textos {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    gap: 20px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.img-fluid {
+    max-height: 350px;
+    object-fit: cover;
+}

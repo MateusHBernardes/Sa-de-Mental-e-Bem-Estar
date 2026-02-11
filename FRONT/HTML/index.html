@@ -6,11 +6,13 @@
   <title>Login</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="../CSS/index.css">
+  <link rel="stylesheet" href="../CSS/always.css">
 </head>
 
 <body>
   <div class="container-fluid min-vh-100 d-flex justify-content-center align-items-center">
+
+  
 
     <form class="p-4 border rounded shadow"
           style="width: 280px;"
@@ -18,6 +20,7 @@
 
       <div class="mb-3">
         <input type="email"
+               id = "email"
                class="form-control"
                placeholder="E-mail"
                required>
@@ -25,6 +28,7 @@
 
       <div class="mb-3">
         <input type="password"
+               id="password"
                class="form-control"
                placeholder="Senha"
                required>
@@ -33,6 +37,8 @@
       <button type="submit" class="btn btn-primary w-100">
         Entrar
       </button>
+
+      <p id="mensageError" class="text-danger mt-3 text-center"></p>
 
     </form>
 
